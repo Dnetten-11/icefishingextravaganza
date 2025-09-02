@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Baffled Lot Ice Fishing Extravaganza - Sign Up</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Capacity Limit Notice -->
+        <div class="capacity-notice">
+            <h2>⚠️ SPACE LIMITED - FIRST 30 REGISTRATIONS ONLY! ⚠️</h2>
+            <p>Don't miss out on this incredible ice fishing adventure!</p>
+        </div>
+
+        <!-- Event Header -->
+        <header class="event-header">
+            <h1>The Baffled Lot Ice Fishing Extravaganza</h1>
+            <div class="event-details">
+                <div class="event-info">
+                    <p><strong>📅 Date:</strong> January 9-11, 2026</p>
+                    <p><strong>📍 Location:</strong> Becker's Resort on Lake Winnibigoshish</p>
+                    <p><strong>💰 Cost:</strong> Total cost expected to be $250-$300 per person (all meals included except lunch on Friday)</p>
+                    <p><strong>💳 Deposit:</strong> $200 non-refundable deposit required</p>
+                </div>
+            </div>
+        </header>
+
+        <!-- Participant Count -->
+        <div class="participant-count">
+            <h3>Total Participants: <span id="participantCount">0</span> / 30</h3>
+        </div>
+
+        <!-- Registration Form -->
+        <div class="registration-section">
+            <h2>Event Registration</h2>
+            
+            <form id="registrationForm" class="registration-form">
+                <!-- Personal Information -->
+                <div class="form-section">
+                    <h3>Personal Information</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fullName" class="form-label">Full Name *</label>
+                            <input type="text" id="fullName" name="fullName" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phoneNumber" class="form-label">Phone Number *</label>
+                            <input type="tel" id="phoneNumber" name="phoneNumber" class="form-control" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address *</label>
+                            <input type="email" id="email" name="email" class="form-control" required>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Emergency Contact -->
+                <div class="form-section">
+                    <h3>Emergency Contact</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="emergencyName" class="form-label">Emergency Contact Name *</label>
+                            <input type="text" id="emergencyName" name="emergencyName" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="emergencyPhone" class="form-label">Emergency Contact Phone *</label>
+                            <input type="tel" id="emergencyPhone" name="emergencyPhone" class="form-control" required>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Activity Selection -->
+                <div class="form-section">
+                    <h3>Which activities do you plan to participate in? (Check all that apply) *</h3>
+                    <div class="checkbox-grid">
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="iceFishing" name="activities" value="Ice Fishing">
+                            <label for="iceFishing">🎣 Ice Fishing</label>
+                        </div>
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="snowmobiling" name="activities" value="Snowmobiling">
+                            <label for="snowmobiling">🛷 Snowmobiling</label>
+                        </div>
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="natureHike" name="activities" value="Nature Hike">
+                            <label for="natureHike">🥾 Nature Hike</label>
+                        </div>
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="cribbage" name="activities" value="Cribbage Tournament">
+                            <label for="cribbage">🎯 Cribbage Tournament</label>
+                        </div>
+                    </div>
+                    <div id="activitiesError" class="error-message hidden">Please select at least one activity.</div>
+                </div>
+
+                <!-- Transportation -->
+                <div class="form-section">
+                    <h3>Transportation</h3>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="willDrive" name="willDrive" value="yes">
+                        <label for="willDrive">🚗 I am willing to provide transportation/drive others</label>
+                    </div>
+                </div>
+
+                <!-- Equipment I Will Bring -->
+                <div class="form-section">
+                    <h3>Equipment I Will Bring</h3>
+                    
+                    <!-- Fishing Gear Section -->
+                    <div class="equipment-subsection">
+                        <h4>Fishing Gear</h4>
+                        <div class="checkbox-grid">
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="fishingGearSelf" name="equipment" value="Fishing gear for myself">
+                                <label for="fishingGearSelf">🎣 Fishing gear for myself</label>
+                            </div>
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="fishingGear2People" name="equipment" value="Fishing gear for 2 people">
+                                <label for="fishingGear2People">🎣 Fishing gear for 2 people</label>
+                            </div>
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="fishingGear3People" name="equipment" value="Fishing gear for 3 people">
+                                <label for="fishingGear3People">🎣 Fishing gear for 3 people</label>
+                            </div>
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="fishingGear4People" name="equipment" value="Fishing gear for 4 people">
+                                <label for="fishingGear4People">🎣 Fishing gear for 4 people</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Snowmobile Section -->
+                    <div class="equipment-subsection">
+                        <h4>Snowmobile</h4>
+                        <div class="checkbox-grid">
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="snowmobileSelf" name="equipment" value="Snowmobile and gear for myself">
+                                <label for="snowmobileSelf">🛷 Snowmobile and gear for myself</label>
+                            </div>
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="snowmobile2People" name="equipment" value="Snowmobiles and gear for 2 people">
+                                <label for="snowmobile2People">🛷 Snowmobiles and gear for 2 people</label>
+                            </div>
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="snowmobile3People" name="equipment" value="Snowmobiles and gear for 3 people">
+                                <label for="snowmobile3People">🛷 Snowmobiles and gear for 3 people</label>
+                            </div>
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="snowmobile4People" name="equipment" value="Snowmobiles and gear for 4 people">
+                                <label for="snowmobile4People">🛷 Snowmobiles and gear for 4 people</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Other Equipment -->
+                    <div class="equipment-subsection">
+                        <h4>Other Equipment</h4>
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="snowmobileRental" name="equipment" value="I would be interested in contributing towards snowmobile rental">
+                            <label for="snowmobileRental">💰 I would be interested in contributing towards snowmobile rental</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Additional Information -->
+                <div class="form-section">
+                    <h3>Additional Information</h3>
+                    <div class="form-group">
+                        <label for="dietaryRestrictions" class="form-label">Special Food Requirements/Dietary Restrictions</label>
+                        <textarea id="dietaryRestrictions" name="dietaryRestrictions" class="form-control" rows="3" placeholder="Please specify any food allergies, dietary restrictions, or special meal requirements..."></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="comments" class="form-label">Comments/Special Requests</label>
+                        <textarea id="comments" name="comments" class="form-control" rows="3" placeholder="Any additional comments, special requests, or information you'd like to share..."></textarea>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn--primary btn--full-width">Register for Event</button>
+            </form>
+        </div>
+
+        <!-- Success Message -->
+        <div id="successMessage" class="success-message hidden">
+            <h3>✅ Registration Successful!</h3>
+            <p>Thank you for registering for The Baffled Lot Ice Fishing Extravaganza. We look forward to seeing you there!</p>
+        </div>
+
+        <!-- Registrations Display -->
+        <div class="registrations-section">
+            <h2>Current Registrations</h2>
+            <div id="registrationsContainer">
+                <p class="no-registrations">No registrations yet. Be the first to sign up!</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
